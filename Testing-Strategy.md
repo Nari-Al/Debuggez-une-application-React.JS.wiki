@@ -17,7 +17,8 @@
 ### Commands
 
 ```bash
-npm run test```
+npm run test
+```
 
 Use coverage reports to target untested logic paths.
 
